@@ -1,0 +1,6 @@
+{
+  "db_path": "eScalesDB.mdb",
+  "sqlite_path": "eScalesDB_portable.sqlite",
+  "json_path": "scale_data.json",
+  "db_fallbacks": []
+}
